@@ -1,0 +1,46 @@
+.calc{
+    width: 300px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px 5px;
+    background-color: black;
+    padding: 10px;
+
+    border-radius: 30px;
+    padding-bottom: 40px;
+}
+
+.display{
+    grid-column: 1 / 5;
+    color: white;
+    gap: 0;
+    margin-top: 20px;
+    width: 290px;
+    height: 80px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-color: gray;
+    border-radius: 10px;
+}
+
+.display p{
+    padding-left: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: 'Consolas';
+
+    height: 60%;
+}
+
+.display small{
+    margin-top: 20px;
+    height: 30%;
+    padding-left: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Consolas';
+}
